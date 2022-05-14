@@ -21,7 +21,7 @@ Here is the breadboard layout.
 
 
 ## Demo video
-https://www.youtube.com/watch?v=fGmVxUpVd8U
+https://youtu.be/_1aqwbNCXdQ
 
 
 ## Challenge and issues encountered:
