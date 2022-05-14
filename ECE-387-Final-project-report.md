@@ -6,25 +6,6 @@ Our team assembled a device that can detect the presence of temperature and humi
 
 ## Components Required:
 
-* Arduino R3 board * 1
-<img width="242" alt="image" src="https://user-images.githubusercontent.com/98713408/168375360-67dcc08b-d7b6-4c2c-90bc-1ab6119f0f8b.png">
-
-* Breadboard * 2
-<img width="334" alt="image" src="https://user-images.githubusercontent.com/98713408/168375382-89baba8e-bf8a-42bf-aad5-6975684b09d1.png">
-
-* Passive buzzer * 1
-<img width="161" alt="image" src="https://user-images.githubusercontent.com/98713408/168375410-1284e928-21be-4af3-a1ae-2cb84ff74011.png">
-
-* Humidity sensor * 1
-<img width="260" alt="image" src="https://user-images.githubusercontent.com/98713408/168407882-4f30deaa-26b0-4821-a7fe-6045ac575935.png">
-
-
-* Jumper wires
-<img width="254" alt="image" src="https://user-images.githubusercontent.com/98713408/168375476-c4c60e10-4b8b-4824-8db7-1b7f39b84284.png">
-
-
-* LCD * 1
-<img width="208" alt="image" src="https://user-images.githubusercontent.com/98713408/168375544-8ed4781b-cfd8-4686-991b-8cf58eb62ef8.png">
 <img width="460" alt="image" src="https://user-images.githubusercontent.com/98713408/168407927-b8cd8dc0-0f7e-44fc-a49b-074924601e5f.png">
 
 
