@@ -10,18 +10,18 @@ Our team assembled a device that can detect the presence of temperature and humi
 <img width="425" alt="image" src="https://user-images.githubusercontent.com/98713408/168407998-95530381-c444-4e27-ae87-0dfd5aa079ac.png">
 
 
-## Component set up
+## Key function of the design
 We live in an environment amid air under a certain temperature and humidity. When the
-temperature is between 18 and 23 degrees Celsius and humidity is about 45-65%RH, we feel
+temperature is between 18 and 23 degrees Celsius, and humidity is about 45-65%RH, we feel
 comfortable, while plants live well under 22-32℃ and 60-80%RH. It is important to keep a good
 environment for human and other creatures. Therefore, every government on the earth invests
 great quantity of manpower and financial resources in detecting and studying the environment. An effective method is to build a weather station. It can be a portal one, high-precision station, or
-one on the highway, in the forest and on the campus. This Adeept weather box kit, or indoor environment monitoring kit, is suitable for beginners for
+one on the highway, in the forest and on the campus. This weather box kit, or indoor environment monitoring kit, is suitable for beginners for
 Arduino, environment enthusiasts and geeks. It can not only detect basic values like temperature
 and humidity, but also air pressure, air pollution index, smog, flammable gas, and light existence. A large screen LCD12864 is included to print data, more modules like button, RGB LED, and
 buzzer added too. A variety of tutorials are provided for you to easily learn about Arduino. Software and hardware are both involved in this kit, which features:
-* 1. Detection of ambient temperature: 0-50 ℃ (±2)
-* 2. Detection of ambient humidity: 20-90%RH (±5%RH)
+1. Detection of ambient temperature: 0-50 ℃ (±2)
+2. Detection of ambient humidity: 20-90%RH (±5%RH)
 3. Detection of liquefied gas, butane, propane, methane, alcohol, hydrogen, smog, etc. 4. Detection of light existence
 5. Alarm with buzzer
 6. Alert by RGB LED
