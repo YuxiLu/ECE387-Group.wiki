@@ -25,6 +25,8 @@ Our team assembled a device that can detect the presence of temperature and humi
 
 * LCD * 1
 <img width="208" alt="image" src="https://user-images.githubusercontent.com/98713408/168375544-8ed4781b-cfd8-4686-991b-8cf58eb62ef8.png">
+<img width="460" alt="image" src="https://user-images.githubusercontent.com/98713408/168407927-b8cd8dc0-0f7e-44fc-a49b-074924601e5f.png">
+
 
 ## Component set up
 
