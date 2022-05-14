@@ -20,6 +20,12 @@ Our team assembled a device that can detect the presence of temperature and humi
 * LCD * 1
 <img width="237" alt="image" src="https://user-images.githubusercontent.com/98713408/168408450-52d714ea-6f12-4a66-b539-3ed5a5bdee4e.png">
 
+* Humidity sensor * 1
+<img width="258" alt="image" src="https://user-images.githubusercontent.com/98713408/168408495-9eb74a76-be82-4368-8a09-8a7ed528da7b.png">
+
+* MQ-2 Gas sensor
+<img width="256" alt="image" src="https://user-images.githubusercontent.com/98713408/168408539-8b0c18da-3a3a-43a3-b64f-ea3c104f1aa5.png">
+
 * 
 <img width="425" alt="image" src="https://user-images.githubusercontent.com/98713408/168407998-95530381-c444-4e27-ae87-0dfd5aa079ac.png">
 
