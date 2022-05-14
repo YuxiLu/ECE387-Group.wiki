@@ -15,6 +15,8 @@ Our team assembled a device that can detect the presence of temperature and humi
 ## Circuit
 Here is the breadboard layout. 
 ![AdeeptWeatherBox-](https://user-images.githubusercontent.com/98713408/168407719-88848d9e-ae5b-4479-9182-3ac25ea01a76.jpg)
+<img width="425" alt="image" src="https://user-images.githubusercontent.com/98713408/168407989-ee6d8a3a-643a-42ab-bc26-668e1f4d3a6c.png">
+
 
 
 ## Demo video
