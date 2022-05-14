@@ -1,7 +1,7 @@
-# Kids toy Project report
-By Rui Yang
+# Final group Project report
+By Rui Yang, Zhilong Yu, Yuxi Lu, Mingshuai Song
 ## project description
-In the kid's toy project, I build a simulation of an open lock game. The player needs to open all three locks of the safe box to win the game. The player needs to find the right position to unlock the box for three different locks respectively. When play is close to the right position, there will be a LED light up to remind the player. There also an ultrasonic distance to check if player's motion is too large. If player touch the alarm, the buzzer will make the noise and game is over.
+Our team assembled a device that can detect the presence of temperature and humidity, air pressure, air pollution, smoke, flammable gases and light. And use LCD to display data, in addition we installed buzzer, LED and four buttons. The first and second blue buttons change what we measure, and you can choose a different number of pages to measure the index you want. The third red button means power on, and the fourth white button means power off. Through the video, we can clearly observe that when we change the surrounding environment, the data of the LCD is also changing, accompanied by the flashing of the LED lights and the sound of the buzzer. This device can help us play a big role in our lives. We can judge the quality of the surrounding air through LCD data, and even we can use it to judge whether there are dangerous gases in the air, such as combustible gases. In addition, we can also use this device to judge whether the index in the air meets certain specific standards. And I think this device can also help us prevent air pollution in time, when the air pollution index is greater than a certain value, this device will remind people the recent conditions.
 
 
 ## Components Required:
