@@ -15,9 +15,9 @@ Our team assembled a device that can detect the presence of temperature and humi
 * Passive buzzer * 1
 <img width="161" alt="image" src="https://user-images.githubusercontent.com/98713408/168375410-1284e928-21be-4af3-a1ae-2cb84ff74011.png">
 
+* Humidity sensor * 1
+<img width="260" alt="image" src="https://user-images.githubusercontent.com/98713408/168407882-4f30deaa-26b0-4821-a7fe-6045ac575935.png">
 
-* Ultrasonic sensor * 1
-<img width="338" alt="image" src="https://user-images.githubusercontent.com/98713408/168375942-3d49f6b3-e565-4db6-abe6-74d1ce8e996e.png">
 
 * Jumper wires
 <img width="254" alt="image" src="https://user-images.githubusercontent.com/98713408/168375476-c4c60e10-4b8b-4824-8db7-1b7f39b84284.png">
