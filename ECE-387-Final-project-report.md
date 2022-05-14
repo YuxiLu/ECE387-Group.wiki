@@ -49,6 +49,9 @@ buzzer added too. A variety of tutorials are provided for you to easily learn ab
 8. Detection of air pressure (300-1100hPa)
 9. Button control of data display by
 
+## frame of design
+<img width="295" alt="image" src="https://user-images.githubusercontent.com/98713408/168408894-7df34276-0747-4cb8-9e93-249cf6824d69.png">
+
 ## Circuit
 Here is the breadboard layout. 
 ![AdeeptWeatherBox-](https://user-images.githubusercontent.com/98713408/168407719-88848d9e-ae5b-4479-9182-3ac25ea01a76.jpg)
@@ -75,8 +78,7 @@ In addition, some pins have specialized functions:
 Serial:0 (RX) and 1 (TX). Used to receive (RX) and transmit (TX) TTL serial data. These pins are
 connected to the corresponding pins of the ATmega8U2 USB-to-TTL Serial chip. External Interrupts: 2 and 3. These pins can be configured to trigger an interrupt on a low value, a
 rising or falling edge, or a change in value. PWM: 3, 5, 6, 9, 10, and 11. Provide 8-bit PWM output with the analogWrite() function. SPI: 10 (SS), 11 (MOSI), 12 (MISO), 13 (SCK). These pins support SPI communication using the SPI
-library. LED: 13. There is a built-in LED driven by digital pin 13. When the pin is HIGH value, the LED is on, when the pin is LOW, it's off. TWI: A4 or SDA pin and A5 or SCL pin. Support TWI communication using the Wire library. The Uno has 6 analog inputs, labeled A0 through A5, each of which provide 10 bits of resolution
-(i.e. 1024 different values). By default they measure from ground to 5 volts, though is it possible
+library. LED: 13. There is a built-in LED driven by digital pin 13. When the pin is HIGH value, the LED is on, when the pin is LOW, it's off. TWI: A4 or SDA pin and A5 or SCL pin. Support TWI communication using the Wire library. The Uno has 6 analog inputs, labeled A0 through A5, each of which provide 10 bits of resolution(i.e. 1024 different values). By default they measure from ground to 5 volts, though is it possible
 to change the upper end of their range using the AREF pin and the analogReference() function. There are a couple of other pins on the board:
 AREF. Reference voltage for the analog inputs. Used with analogReference(). Reset. Bring this line LOW to reset the microcontroller. Typically used to add a reset button to
 shields which block the one on the board.
@@ -87,3 +89,4 @@ https://youtu.be/_1aqwbNCXdQ
 
 
 ## Challenge and issues encountered:
+The most challenge part is that we made the logo of the campus. We study about how to set each pixel on the LCD screen. It takes our lots of time to put a school badge on the boot screen.
