@@ -7,6 +7,7 @@ Our team assembled a device that can detect the presence of temperature and humi
 ## Components Required:
 
 <img width="460" alt="image" src="https://user-images.githubusercontent.com/98713408/168407927-b8cd8dc0-0f7e-44fc-a49b-074924601e5f.png">
+<img width="425" alt="image" src="https://user-images.githubusercontent.com/98713408/168407998-95530381-c444-4e27-ae87-0dfd5aa079ac.png">
 
 
 ## Component set up
@@ -15,7 +16,7 @@ Our team assembled a device that can detect the presence of temperature and humi
 ## Circuit
 Here is the breadboard layout. 
 ![AdeeptWeatherBox-](https://user-images.githubusercontent.com/98713408/168407719-88848d9e-ae5b-4479-9182-3ac25ea01a76.jpg)
-<img width="425" alt="image" src="https://user-images.githubusercontent.com/98713408/168407989-ee6d8a3a-643a-42ab-bc26-668e1f4d3a6c.png">
+
 
 
 
